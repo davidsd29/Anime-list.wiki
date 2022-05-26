@@ -10,7 +10,6 @@
 * [Version Control](https://github.com/davidsd29/Anime-list/wiki/git)
 * [Local Dev Environment](https://github.com/davidsd29/Anime-list/wiki/local)
 * [Linters and Standards](https://github.com/davidsd29/Anime-list/wiki/linters)
-* [Deployment](https://github.com/davidsd29/Anime-list/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/davidsd29/Anime-list/wiki/templating)

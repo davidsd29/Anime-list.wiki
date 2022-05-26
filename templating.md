@@ -1,5 +1,3 @@
-# Templating
-
 To choose a template engine I researched 4 different ones.
 Write about your templating engine.
 * pug

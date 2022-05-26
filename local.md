@@ -1,10 +1,8 @@
-# Local Dev Environment
-
 ## Terminal
 
 Voor my terminal I use Bash and the built in terminal in VS-Code
 
-## Brouwser
+## Browser
 
 My default brewer is chrome. I use this because I can go to my google applications so much easier and it also looks better. The brouwser also supports quite a few things and you can also add certain extensions to the brouwser that can come in handy.
 

@@ -1,5 +1,3 @@
-# Resources
-
 ## Aplication
 The applications I used to create my wiki are:
 

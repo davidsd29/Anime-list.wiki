@@ -1,4 +1,3 @@
-# Database Structure
 ## Conection
 
 I made my DB connection using an async function. To keep my data secure I use a dotenv file. To make sure my connection is made, a console log is made showing that connection has been made to the database.

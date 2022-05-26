@@ -1,5 +1,3 @@
-# Job Story
-
 To see which feature I am going to build and to get an idea of ​​what I am going to make I have written 4 job stories:
 
 1. When I see an intresting anime, I want to save it in my list, so I can watch it later.

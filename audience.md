@@ -1,5 +1,3 @@
-# Target Audience
-
 The target group I am targeting are anime lovers to match people based on their liked anime's. The target audience may vary in age and taste for anime.
 
 Anime lovers like to keep their anime's orderd. Sometimes they see an anime passing by and want to see it. But because they are already watching on one they don't want to start watching it now but later. That's why they want to have an animelist toe put their "toe be watch" or "liked" anime in. This way you have an overview of your animes and you can put them in order.

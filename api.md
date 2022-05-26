@@ -1,4 +1,3 @@
-  # API's
 ## Web API
 
 The API I use for my application is Drag and Drop. I apply this in the user's favorite list. In the fav list of the user the animes will be in an automatic order, but sometimes you want it in a different order. Insted of clicking every time the user is able to drag and drop the anime in the preferred position.

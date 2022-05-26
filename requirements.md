@@ -1,6 +1,3 @@
-# Requirements List
-
-
 The job stories I will build are:
 1. When I see an intresting anime, I want to save it in my list, so I can watch it later.
 2. When I have an anime list, I want to move my anime's up en down in my list, so i can put my favorite first.

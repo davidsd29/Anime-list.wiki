@@ -1,5 +1,3 @@
-# Concept
-
 While brainstorming for an idea for my application, a few ideas came up, such as:
 
 * Sneakers: Based on your licked shoes you could find a match with another person who also liked that shoe.
