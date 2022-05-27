@@ -1,5 +1,3 @@
-# Linters
-
 ## What is a linter?
 
 A linter is a tool to help you improve your code. It analyze your source code and looking for problems.

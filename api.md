@@ -3,8 +3,8 @@
 The API I use for my application is Drag and Drop. I apply this in the user's favorite list. In the fav list of the user the animes will be in an automatic order, but sometimes you want it in a different order. Insted of clicking every time the user is able to drag and drop the anime in the preferred position.
 
 The reason I chose this api was to make it easier for the user, we want to provide the user with the best user experience.
-![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/drag-drop.png)
-![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/PEmove.png)
+![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/drag-drop.PNG)
+![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/PEmove.PNG)
 
 ### Third party API
 
@@ -12,4 +12,4 @@ To use an external API I chose Animechan, this api didn't have exactly what I wa
 
 Animechan didn't have an authentication so I could fetch the data easily.
 The API has opver 10.000 anime quoats, so every time an user checks de detail page, it renders a new quote.
-![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/quote.png)
+![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/quote.PNG)
