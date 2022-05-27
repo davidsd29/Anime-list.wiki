@@ -3,8 +3,9 @@
 The API I use for my application is Drag and Drop. I apply this in the user's favorite list. In the fav list of the user the animes will be in an automatic order, but sometimes you want it in a different order. Insted of clicking every time the user is able to drag and drop the anime in the preferred position.
 
 The reason I chose this api was to make it easier for the user, we want to provide the user with the best user experience.
-![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/drag-drop.PNG)
-![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/PEmove.PNG)
+|Drag & Drop   	|buttons  	|
+|---	|---	|
+|![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/drag-drop.PNG)|![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/PEmove.PNG)|
 
 ### Third party API
 
