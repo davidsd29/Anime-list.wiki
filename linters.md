@@ -43,4 +43,4 @@ But I will keep prettier because then I can combine those 2 which seems a perfec
 ### My ESLint rules
 ![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/linters/rules.PNG) 
 
-
+If you have red everything you must send me a photo of your pc setup otherwise I just waisted my time on this 👯‍♀️ 
