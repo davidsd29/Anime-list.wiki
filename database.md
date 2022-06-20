@@ -1,3 +1,7 @@
+## Database choice
+
+For my database, I looked at MongoDB and Mongoose. Both were easy to use and efficient to work with. Why I still chose MongoDB was because the error handling was easier to solve/find than with Mongoose. I found debugging with Mongoose quite difficult and with MongoDB I could easily find help on the internet. 
+
 ## Conection
 
 I made my DB connection using an async function. To keep my data secure I use a dotenv file. To make sure my connection is made, a console log is made showing that connection has been made to the database.

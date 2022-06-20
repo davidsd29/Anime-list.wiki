@@ -1,3 +1,5 @@
+## What is progressive enhancement?
+
 Progressive enhancement is creating a design that achieves the best user experience de developer can deliver. But not all browsers can support the best user experience. That's why the developers have to build the application/sites that's useable for everyone. From there we can make it more and more efficient and easier for the user. By building it like this everyone can use it and people with a better laptop/browser get a better experience.
 
 In short: It is a useful technique that allows web developers to focus on developing the best possible websites while making those websites work on multiple user.

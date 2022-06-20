@@ -12,6 +12,17 @@ For my application I use **VS-Code**. I have used this editor before and find it
 
 I tried another one called code writer but I think it's shit. because you can't do much with it and it doesn't look good. I do plan to try miss phpstorm in the future. let's see how it is
 
+| Benefits                                                      | Cons                                                                      |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Free                                                          |                                                                           |
+| You can work together through share                           |                                                                           |
+| You can have many extensions local                            | You have to install almost everything yourself                            |
+| You can run your code live on the brouwser                    | When merging, you can't compare and adjust. It has to be done separately. |
+| Built in terminal                                             |                                                                           |
+| Adding icons to files, makes it visually better               |                                                                           |
+| You can write markdown into it                                |                                                                           |
+| Easy to find help on google because it is a well known editor |                                                                           |
+
 ### Settings
 
 I adjusted my settings.json in my editor but mainly to adjust the colors in my editor to preference. To create the darkmode in my style.

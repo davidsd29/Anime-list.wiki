@@ -14,3 +14,15 @@ To use an external API I chose Animechan, this api didn't have exactly what I wa
 Animechan didn't have an authentication so I could fetch the data easily.
 The API has opver 10.000 anime quoats, so every time an user checks de detail page, it renders a new quote.
 ![](https://github.com/davidsd29/Anime-list/blob/main/assets/img/wiki/API/quote.PNG)
+
+This is my code I wrote to get the API. I use fetch to store the data from the link in a variable.
+
+```const quoteInput = document.getElementById('quote-text'),
+  name = document.getElementById('quote-name');
+
+fetch('https://animechan.vercel.app/api/random')
+  .then((response) => response.json())
+  .then((quote) => {
+    quoteInput.textContent = `'${quote.quote}'`;
+    name.textContent = `~${quote.character}~`;
+  });```
