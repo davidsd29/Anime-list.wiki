@@ -6,8 +6,11 @@ For my database, I looked at MongoDB and Mongoose. Both were easy to use and eff
 
 I made my DB connection using an async function. To keep my data secure I use a dotenv file. To make sure my connection is made, a console log is made showing that connection has been made to the database.
 
+
 ## Collection
 In my database I have made several collections. I did this because I collect several information that do not belong together. I have 2 different collections named Animes and Users.
+
+<img width="180" alt="db collection" src="https://user-images.githubusercontent.com/22005581/174609476-1072b799-cbc4-4453-8be0-8feeb86565e3.PNG">
 
 ### Animes
  
@@ -21,6 +24,9 @@ In my animes collection I have the following data:
 * episode: int32
 * storyline: string
 * genres: array > string
+
+<img width="511" alt="collection anime" src="https://user-images.githubusercontent.com/22005581/174609514-5b738eef-d2b7-4fb3-930d-07378db5a715.PNG">
+
 
 The users can lose enough information about the anime. The picture, name, number of episodes, a description of the anime and what they think about the anime.
 
