@@ -13,6 +13,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/davidsd29/Anime-list/wiki/templating)
+* [Application Optimization](https://github.com/davidsd29/Anime-list/wiki/optimization)
 * [Database structure](https://github.com/davidsd29/Anime-list/wiki/database)
 
 ## Client-side
